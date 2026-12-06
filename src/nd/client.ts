@@ -17,9 +17,9 @@ export default {
   "tracking": {
     "pixel": "",
     "ga4": "G-7KKJ0D4BB3",
-    "ads": "",
-    "adsLeadLabel": "",
-    "adsBookedLabel": "",
+    "ads": "AW-11375004135",
+    "adsLeadLabel": "kKqoCLmXrMYdEOeTg7Aq",
+    "adsBookedLabel": "uY8pCLyXrMYdEOeTg7Aq",
     "clarity": ""
   },
   "booking": {
